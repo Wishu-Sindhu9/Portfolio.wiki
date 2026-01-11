@@ -1,3 +1,4 @@
+![Understanding Exposure](https://github.com/Wishu-Sindhu9/Portfolio/blob/main/ChatGPT%20Image%20Jan%2011%2C%202026%2C%2011_02_19%20PM.png)
 # Table of Contents
 1. [Introduction](#Introduction)
 2. [What is Exposure?](#What-is-Exposure?)
