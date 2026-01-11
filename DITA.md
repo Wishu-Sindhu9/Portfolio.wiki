@@ -7,7 +7,7 @@ The uniformity that DITA provides to your writing process ensures that your user
 ## Table of Contents
 1. [DITA Specifications](#DITA-Specifications)
 2. [Benefits of Using DITA](#Benefits-of-Using-DITA)
-3. [Tools for Writing with DITA](#Tools for Writing with DITA)
+3. [Tools for Writing with DITA](#Tools-for-Writing-with-DITA)
 4. [Summary](#Summary)
 
 ## DITA Specifications 
