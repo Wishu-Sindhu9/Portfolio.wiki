@@ -4,8 +4,15 @@ Darwin Information Typing Architecture (DITA) is an XML data model that enables 
 
 The uniformity that DITA provides to your writing process ensures that your users receive a consistent reading and visual experience, even when the documentation is spread across a team of varied writers. When all your content is uniform in the way it is arranged and framed, the users get a more intuitive and obvious experience across all versions of a product and even across different products that your company offers.
 
+## Table of Contents
+1. [DITA Specifications](#DITA-Specifications)
+2. [Benefits of Using DITA](#Benefits-of-Using-DITA)
+3. [Tools for Writing with DITA](#Tools for Writing with DITA)
+4. [Summary](#Summary)
+
 ## DITA Specifications 
-![DITA Models](url)
+![DITA Models](https://github.com/Wishu-Sindhu9/Portfolio/blob/main/DITA_Models.png)
+
 OASIS Darwin Information Typing Architecture Technical Committee is a dedicated technical community that manages and works on further evolving DITA as an authoring standard. Many big and renowned companies are a part of this technical committee, and they also sponsor DITA and help to grow it further. Adobe Systems, Cisco, Dell, IBM, Microsoft, Oracle, ACP, SDL, AG, and VMware are some of the big names that are a part of this committee. 
 The OASIS DITA Technical Committee develops the DITA specification and defines the different elements that form a part of it. 
 The DITA architecture can be divided into three editions:
@@ -51,4 +58,32 @@ A technical writer would use the learning and training edition when:
 | Learning Curve | Low | Medium | High |
 | Typical Users | Beginners, small teams | Technical writers, product teams | Instructional designers, trainers, L&D teams |
 
-[wishu.sindhu@gmail.com](mailto:wishu.sindhu@gmail.com)
+Technical writers would benefit from understanding the principles behind this architecture. This understanding will help them visualize the end documentation more vividly and adapt the DITA methodology in their writing more effectively. For detailed information about DITA specifications, you may visit the [OASIS DITA Overview](http://docs.oasis-open.org/dita/dita/v1.3/errata02/os/complete/part0-overview/introduction/dita-release-overview.html#ditaspec) webpage.
+
+## Benefits of Using DITA
+
+DITA’s huge popularity stems from the various benefits that this architecture provides. Below are some of the main advantages that have made DITA the de facto standard in the technical writing community. 
+* **Single Sourcing:** One of the biggest advantages of DITA is that it allows you to generate several types of output formats from a single source. You can write your content in one place and produce any kind of output that you want, such as HTML. PDF, Microsoft Word, ePub, Markdown, etc., using a free open-source Open Tool Kit (OTK) or a free software like XMLMind. This allows you to focus primarily on the content without having to worry about the production and formatting aspects.
+* **Scale:** DITA allows you to easily produce, edit, and modify huge documents spanning thousands of pages, something that turns into a very daunting task while using any other word processor, like Microsoft Word. DITA also allows you to easily assemble content related to new releases on top of the old releases and present it to the end user in an easily consumable way. 
+* **Ability to Define Own Content Templates:** DITA does provide you with a lot of default content templates that you can use for technical documentation. However, it also provides you the flexibility to design your own content templates to differentiate your documentation from other organizations and make it more aligned with the type of content that you are authoring and the style of your organization. 
+* **Personalization of Content:** DITA allows you to personalize the content that you have written and personalize it based on the needs of the audience you are delivering that content to. This makes the end users happy as they don’t have to read or scroll through a huge amount of information that is of no use to them. This is made possible by the functionality that allows you to condition or flag your content into different categories. So, a technical writer can still write the same content that includes all the information, but profile some topics as basic user content and some other topics as advanced user content, and, in this way, generate two different outputs personalized for two different types of users from the same source file. 
+* **Reusability:** DITA allows you to reuse content without having to copy and paste it. There are many instances where you might have to reuse the content, such as when the same topic is relevant for more than one user guide or when the same information is relevant for more than one topic. In such instances, DITA architecture makes it possible for you to reference the original topic or link that topic again at the place where that information is needed. This also makes modifying or correcting information much easier because you do not have to make changes at every single point that information is mentioned. You can just make changes in the source topic, and those changes will reflect throughout your document or even multiple documents. 
+
+## Tools for Writing with DITA
+
+There are multiple DITA XML authoring tools available in the market that allow you to write in DITA. Some of the most popular DITA XML editors are:
+* Oxygen XML Author
+* Adobe FrameMaker
+* SDL
+* IXIASOFT DITA CCMS
+* easyDITA
+
+All of these tools are good, and the features that they provide are pretty evenly matched. Based on your own preference, you might like the layout and workflow of one tool better than the other. The good thing is that most of these XML editors offer a thirty-day trial version. So, you can download the trial version of the tools that interest you the most to find out which one works best for you before purchasing the license.
+
+## Summary
+
+If you are not using the DITA XML methodology, your content is locked into the format in which you initially created your content and gets tied to a specific delivery platform. This requires you to convert and reformat your content every time you need to distribute it on a different platform or through a different delivery platform. This often becomes a very time-consuming and sometimes even an expensive exercise. 
+
+Another issue is that when you have a team of multiple writers or when a writer leaves your organization and a new writer joins your organization, your users will be able to tell the difference and might find the inconsistency in writing style bothersome. Also, making changes to documents or navigating through a huge list of topics can become quite a problematic task for both the writers and the end users. 
+
+The structure and tools that DITA brings to technical writing eliminate all of these difficulties while making the process of creating technical documentation much easier for the writers and consuming the content much easier and enjoyable for the end users. For more information, you may reach out to me at [wishu.sindhu@gmail.com](mailto:wishu.sindhu@gmail.com).
