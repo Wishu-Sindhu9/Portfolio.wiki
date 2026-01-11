@@ -86,4 +86,10 @@ If you are not using the DITA XML methodology, your content is locked into the f
 
 Another issue is that when you have a team of multiple writers or when a writer leaves your organization and a new writer joins your organization, your users will be able to tell the difference and might find the inconsistency in writing style bothersome. Also, making changes to documents or navigating through a huge list of topics can become quite a problematic task for both the writers and the end users. 
 
-The structure and tools that DITA brings to technical writing eliminate all of these difficulties while making the process of creating technical documentation much easier for the writers and consuming the content much easier and enjoyable for the end users. For more information, you may reach out to me at [wishu.sindhu@gmail.com](mailto:wishu.sindhu@gmail.com).
+The structure and tools that DITA brings to technical writing eliminate all of these difficulties while making the process of creating technical documentation much easier for the writers and consuming the content much easier and enjoyable for the end users. The following webinar can clear most of the doubts you might have. 
+<div align="left"> 
+	<a href="https://www.youtube.com/watch?v=WAw_hbFn1C0"> 
+		<img src="https://img.youtube.com/vi/WAw_hbFn1C0/0.jpg" style="width:100%;"> 
+	</a> 
+
+For more information, you may reach out to me at [wishu.sindhu@gmail.com](mailto:wishu.sindhu@gmail.com).
