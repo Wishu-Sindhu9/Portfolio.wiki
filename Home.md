@@ -24,3 +24,4 @@
 | Learning Curve | Low | Medium | High |
 | Typical Users | Beginners, small teams | Technical writers, product teams | Instructional designers, trainers, L&D teams |
 
+[wishu.sindhu@gmail.com](mailto:wishu.sindhu@gmail.com)
