@@ -1,4 +1,4 @@
-![Wishu Sindhu](https://github.com/Wishu-Sindhu9/Portfolio/blob/main/WPDP.jpg)
+![Wishu Sindhu](https://github.com/Wishu-Sindhu9/Portfolio/blob/main/W1.jpg)
 
 _Hello and welcome to my portfolio._
 
