@@ -1,3 +1,5 @@
+![Password Manager](https://github.com/Wishu-Sindhu9/Portfolio/blob/main/password_manager.png)
+
 # Table of Contents
 1. [Introduction](#Introduction)
 2. [Why is a Password Manager Necessary?](#Why-is-a-Password-Manager-Necessary?)
