@@ -86,12 +86,13 @@ All of these tools are good, and the features that they provide are pretty evenl
 
 If you are not using the DITA XML methodology, your content is locked into the format in which you initially created your content and gets tied to a specific delivery platform. This requires you to convert and reformat your content every time you need to distribute it on a different platform or through a different delivery platform. This often becomes a very time-consuming and sometimes even an expensive exercise. 
 
-Another issue is that when you have a team of multiple writers or when a writer leaves your organization and a new writer joins your organization, your users will be able to tell the difference and might find the inconsistency in writing style bothersome. Also, making changes to documents or navigating through a huge list of topics can become quite a problematic task for both the writers and the end users. 
+Another issue is that when you have a team of multiple writers or when a writer leaves your organization and a new writer joins your organization, your users will be able to tell the difference and might find the inconsistency in writing style bothersome. Additionally, making changes to documents or navigating through a large list of topics can become a challenging task for both writers and end users. 
 
-The structure and tools that DITA brings to technical writing eliminate all of these difficulties while making the process of creating technical documentation much easier for the writers and consuming the content much easier and enjoyable for the end users. The following webinar can clear most of the doubts you might have. 
+The structure and tools that DITA brings to technical writing eliminate all these difficulties, making the process of creating technical documentation much easier for writers and consuming the content much easier and enjoyable for end users. The following webinar can clear most of the doubts you might have. 
 <div align="left"> 
 	<a href="https://www.youtube.com/watch?v=WAw_hbFn1C0"> 
 		<img src="https://img.youtube.com/vi/WAw_hbFn1C0/0.jpg" style="width:100%;"> 
 	</a> 
+</div>
 
 For more information, you may reach out to me at [wishu.sindhu@gmail.com](mailto:wishu.sindhu@gmail.com).
