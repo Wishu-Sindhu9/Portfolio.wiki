@@ -51,5 +51,5 @@ With strong end-to-end encryption, AES-256 and RSA 3072-bit cryptography, and ad
 
 Enpass is perfect for organizations that value data privacy, regulatory compliance, and infrastructure control, without sacrificing usability or modern features. It’s a solution built not just for convenience, but for organizations that understand that architecture matters.
 
-To experience the superior benefits, [start your free trial](https://www.enpass.io/business-standard/) today.
+To experience the superior benefits, [start your free trial](https://www.enpass.io/downloads/) today.
 
