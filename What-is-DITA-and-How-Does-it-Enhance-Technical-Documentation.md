@@ -1,6 +1,7 @@
 # Table of Contents
 1. [Introduction](#Introduction)
 2. [DITA Specifications](#DITA-Specifications)
+    1. [DITA Editions Feature Comparison](#DITA-Editions-Feature-Comparison)
 3. [Benefits of Using DITA](#Benefits-of-Using-DITA)
 4. [Tools for Writing with DITA](#Tools-for-Writing-with-DITA)
 5. [Summary](#Summary)
