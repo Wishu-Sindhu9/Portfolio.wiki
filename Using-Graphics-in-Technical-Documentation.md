@@ -1,3 +1,4 @@
+![Graphics in Technical Documentation](https://github.com/Wishu-Sindhu9/Portfolio/blob/main/Graphics_in_Technical_Documentation.png)
 ## Overview
 
 The job title ‘Technical Writer’ includes the word ‘writer’. However, in most scenarios, technical documentation does not consist solely of written text. Graphics and, sometimes, even videos are an integral part of present-day technical documentation.
