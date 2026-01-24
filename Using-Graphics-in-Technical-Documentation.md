@@ -23,6 +23,8 @@ Novice users might not have much use for diagrams. However, they are really valu
 
 * **Infographics:** Infographics are the best choice when you want to summarize, make comparisons, or provide high-level explanations. While they cannot provide detailed explanations, infographics are easy to scan and remember, which makes them good for both technical and non-technical audiences. 
 
+![Graphic Types Comparison](https://github.com/Wishu-Sindhu9/Portfolio/blob/main/Graphics_Types_Comparison.png)
+
 ## Tools for Creating Graphics
 
 We have talked a lot about why graphics are important. Now, let’s take a look at the situations when we should avoid using graphics.
