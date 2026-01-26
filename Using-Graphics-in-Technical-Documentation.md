@@ -3,8 +3,10 @@
 ## Table of Contents
 1. [Overview](#Overview)
 2. [Need for Graphics in Technical Documentation](#Need-for-Graphics-in-Technical-Documentation)
-2. [Types of Graphics Used in Technical Documentation](#Types-of-Graphics-Used-in-Technical-Documentation)
-3. [Tools for Creating Graphics](#Tools-for-Creating-Graphics)
+3. [Types of Graphics Used in Technical Documentation](#Types-of-Graphics-Used-in-Technical-Documentation)
+4. [Tools for Creating Graphics](#Tools-for-Creating-Graphics)
+5. [When Not to Use Graphics in Technical Documentation](#When-Not-to-Use-Graphics-in-Technical-Documentation)
+6. [Summary](#Summary)
 
 ## Overview
 
