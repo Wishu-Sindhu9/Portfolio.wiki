@@ -1,12 +1,22 @@
 ![Graphics in Technical Documentation](https://github.com/Wishu-Sindhu9/Portfolio/blob/main/Graphics_in_Technical_Documentation.png)
+
+## Table of Contents
+1. [Overview](#Overview)
+2. [Need for Graphics in Technical Documentation](#Need-for-Graphics-in-Technical-Documentation)
+2. [Types of Graphics Used in Technical Documentation](#Types-of-Graphics-Used-in-Technical-Documentation)
+3. [Tools for Creating Graphics](#Tools-for-Creating-Graphics)
+
 ## Overview
 
 The job title ‘Technical Writer’ includes the word ‘writer’. However, in most scenarios, technical documentation does not consist solely of written text. Graphics and, sometimes, even videos are an integral part of present-day technical documentation.
 In this article, we will learn about the different types of graphics, why and how they are used, and the tools that you, as a technical writer, can utilize to create them. 
+
 ## Need for Graphics in Technical Documentation
 
 I think I can assume with almost complete certainty that, along with creating technical documentation, you have also consumed it. And with a slightly lower level of certainty, I am assuming that most of the time, you didn’t go through any piece of technical documentation to learn something. You referred to those documents because you were stuck at some point and needed some answers in order to proceed forward and complete the task that you had started. 
+
 If your experience is close to mine or those of the people I know, the endless pages of text give you an uneasy feeling. You dread having to read multiple long paragraphs of text to find a simple answer. On the contrary, if you happen to find a graphic that solves your problem clearly, it brings a smile to your face. 
+
 It is true that many times graphics are essential. You just cannot explain certain things without the use of graphics. At other times, they enhance the user’s understanding of the accompanying text. However, one place where more technical writers should employ them more is when a whole page, or a few pages, of text can be replaced by a single graphic.  
 
 ## Types of Graphics Used in Technical Documentation
@@ -27,11 +37,19 @@ Novice users might not have much use for diagrams. However, they are really valu
 
 ## Tools for Creating Graphics
 
+There are numerous graphic design products floating in the market, and new ones keep showing up frequently. Some tools are free, though most are paid. If you are a freelancer, you can check out the following list to find out what works for you. If you work for an organization, you might like something enough to pitch it to your manager as an upgrade. 
+
+* **Screenshot and Image Capture Tools:** Snagit, Greenshot (Free)
+* **Diagramming and Flowchart Tools:** draw.io (Free), yEd (Free), Microsoft Visio, Lucidchart, SmartDraw, Mermaid, Creately
+* **Infographic and Visual Design Tools:** Canva, Adobe Express, Piktochart, Visme
+
+## When Not to Use Graphics in Technical Documentation
+
 We have talked a lot about why graphics are important. Now, let’s take a look at the situations when we should avoid using graphics.
 
 * **When the UI or System Changes Frequently:** In such cases, the graphics become outdated very quickly.
 * **When the Task is Simple or Self-explanatory:** When a few words can explain the idea clearly, a graphic adds noise. 
-*** When Graphics Duplicate the Text Without Adding Clarity:** If the image merely repeats what the text already explains clearly, it’s unnecessary.
+* **When Graphics Duplicate the Text Without Adding Clarity:** If the image merely repeats what the text already explains clearly, it’s unnecessary.
 
 ## Summary
 
